@@ -31,10 +31,23 @@ Flutter와 Dart로 구성한 계정 프로필 화면 연습
 
 ## 💼 Experience
 
-- **Data Analyst / Engineer 인턴**  
-  Google Cloud Storage, BigQuery, Python, SQL 등을 활용한 데이터 수집·가공과 분석 지원
-- **데이터 분석 공모전 장려상**  
-  지역 도시의 산후조리원 폐업률과 발전 가능성의 관계를 분석
+### Internship · Data Analyst / Engineer
+
+**Key Tools:** Google Cloud Storage · BigQuery · Python · SQL · SAP ERP
+
+**Responsibilities**
+- Data collection and analysis using SAP ERP and VPN.
+- Performed ELT processes and prepared data for analysis.
+- Designed data models for specific analytics purposes.
+- Created source documentation to support analysis and reporting.
+
+**Results & Skills Gained**
+- Enhanced SQL and Python data analysis skills.
+- Gained experience in client-specific data management.
+
+### 데이터 분석 공모전 장려상
+
+지역 도시의 산후조리원 폐업률과 발전 가능성의 관계를 분석
 
 ## 🛠 Toolkit
 
