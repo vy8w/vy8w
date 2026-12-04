@@ -1,3 +1,5 @@
+![Pyo Jeongin — Data, Insight, Ideas](./profile-banner.svg)
+
 # Hi, I'm Pyo Jeongin.
 
 **Data Analysis · Data Engineering · Building**
