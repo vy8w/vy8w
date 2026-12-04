@@ -54,13 +54,13 @@ Flutter와 Dart로 구성한 계정 프로필 화면 연습
 ## 🛠 Toolkit
 
 **Data**  
-Python · SQL · Pandas · NumPy · Matplotlib
+![Python](https://img.shields.io/badge/Python-365477?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-365477?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-365477?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-365477?style=flat-square&logo=numpy&logoColor=white) <img src="https://matplotlib.org/3.5.0/_static/images/logo2.svg" alt="Matplotlib" height="20" />
 
 **Development**  
-Java · JavaScript · Flutter · Git
+![Java](https://img.shields.io/badge/Java-365477?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-365477?style=flat-square&logo=javascript&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-365477?style=flat-square&logo=flutter&logoColor=white) ![Git](https://img.shields.io/badge/Git-365477?style=flat-square&logo=git&logoColor=white)
 
 **Cloud**  
-Google Cloud · BigQuery
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-365477?style=flat-square&logo=googlecloud&logoColor=white) ![BigQuery](https://img.shields.io/badge/BigQuery-365477?style=flat-square&logo=googlebigquery&logoColor=white)
 
 ## 📬 Contact
 
