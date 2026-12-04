@@ -1,80 +1,52 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Welcome%20to%20vy8w's%20Profile!&fontSize=35&fontColor=ffffff)
+# Hi, I'm Pyo Jeongin.
 
-# 👋 Hello, I'm Pyo Jeongin!
+**Data Analysis · Data Engineering · Building**
 
-I am focused on growing as a **Data Analyst, Data Engineer**, specializing in building efficient data pipelines, processing, and optimizing data workflows.
-My passion lies in uncovering the value of data to provide actionable business insights. I strive to solve problems using various tools and technologies.
+데이터를 더 나은 아이디어로 연결합니다.
+데이터를 이해하고, 문제를 정의하고, 분석과 도구로 유용한 결과를 만듭니다.
 
----
+## 📌 Selected Projects
 
-## 🛠 Technical Skills
+**[SmartStore Weekly Sales Analysis](https://github.com/vy8w/smartstore-weekly-sales-classification)**  
+주간 매출 데이터를 분석하고 상위 매출 주차를 분류하는 프로젝트
 
-### 💻 Programming Languages
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.notion.so/Python-f926fb9b78934652a4c614222ab6e5bc?pvs=21)
-[![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white)](https://www.notion.so/Java-4549f33c77c348959baeed07b75f786b?pvs=21)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://www.notion.so/Html-CSS-JavaScript-7ad610d504bd49c5b80ec0a97e783f55?pvs=21)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://www.notion.so/Html-CSS-JavaScript-7ad610d504bd49c5b80ec0a97e783f55?pvs=21)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://www.notion.so/Html-CSS-JavaScript-7ad610d504bd49c5b80ec0a97e783f55?pvs=21)
-[![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)](https://www.notion.so/MySql-04dfcfed924d4b2c8e155bda2ba26f1b?pvs=21)
-[![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)](https://www.notion.so/Oracle-7b7db3fb744040c28a6603a385c108a3?pvs=21)
+**[Sleep & Stress Analysis](https://github.com/vy8w/sleep_stress_project)**  
+수면·신체활동 데이터를 탐색하고 스트레스 예측 모델을 비교한 프로젝트
 
-### 📊 Data Analysis & Visualization
-[![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)](https://www.notion.so/Python-f926fb9b78934652a4c614222ab6e5bc?pvs=21)
-[![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)](https://www.notion.so/Python-f926fb9b78934652a4c614222ab6e5bc?pvs=21)
-[![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)](https://www.notion.so/Google-Colab-a00a7aa467bc412c982a359ead9867f0?pvs=21)
-[![Matplotlib](https://img.shields.io/badge/Matplotlib-3776AB?style=flat-square&logo=matplotlib&logoColor=white)](https://matplotlib.org/stable/index.html)
+**[Smart Pomodoro Timer](https://github.com/vy8w/smart-pomodoro-timer)**  
+Python과 Arduino의 시리얼 통신을 활용한 집중 시간 관리 도구
 
-### ☁️ Cloud & Tools
-[![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)]()
-[![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)]()
-[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)]()
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)]()
+**[Flutter Account Profile UI](https://github.com/vy8w/flutter-account-profile-ui)**  
+Flutter와 Dart로 구성한 계정 프로필 화면 연습
 
----
+## 🤝 Team Projects
 
-## 📈 GitHub Statistics
+**[Offline RAG Chatbot](https://github.com/heeannw/BigData_team3)**  
+폐쇄망에서 운영 문서를 검색해 문의와 장애 진단을 지원하는 챗봇  
+**담당:** 초기 Mock 프로토타입 및 기본 평가 기준 작성
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vy8w&layout=donut&show_icons=true&theme=material-palenight&hide_border=true&bg_color=20232a&icon_color=58A6FF&text_color=fff&title_color=58A6FF&count_private=true" width=38% />
-</a>    
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img src="https://github-readme-stats.vercel.app/api?username=vy8w&show_icons=true&theme=material-palenight&hide_border=true&bg_color=20232a&icon_color=58A6FF&text_color=fff&title_color=58A6FF&count_private=true" width=56% />
-</a>
-<a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=vy8w&theme=react-dark&bg_color=20232a&hide_border=true&line=58A6FF&color=58A6FF" width=94% />
-</a>
+**[Korean Hate Speech Classification](https://github.com/vy8w/hate-speech-project)**  
+한국어 댓글 분류를 위한 데이터와 모델 실험  
+**담당:** 데이터셋 준비 및 전처리
 
----
+## 💼 Experience
 
-## 📌 Key Projects
+- **Data Analyst / Engineer 인턴**  
+  Google Cloud Storage, BigQuery, Python, SQL 등을 활용한 데이터 수집·가공과 분석 지원
+- **데이터 분석 공모전 장려상**  
+  지역 도시의 산후조리원 폐업률과 발전 가능성의 관계를 분석
 
-### 1️⃣ **Analysis of Postpartum Care Facility Closure Rates in Local Cities (Competition Winner)**
-- **Tech Stack:** Python, Pandas
-- **Description:** Studied the correlation between postpartum care facility closure rates and development potential in local cities, providing data-driven insights.
-- **Achievements:** Won the **Encouragement Award** at a competition hosted by the Korea Information and Communication Security and Ethics Society.
+## 🛠 Toolkit
 
-### 2️⃣ **AI-Based Waste Classification System**
-- **Tech Stack:** Python, TensorFlow, OpenCV
-- **Description:** Developed a system that classifies waste using a webcam and controls waste separation using Arduino.
+**Data**  
+Python · SQL · Pandas · NumPy · Matplotlib
 
-### 3️⃣ **Internship - Data Analyst/Engineer**
-- **Key Tools:** Google Cloud Storage, BigQuery, Python, SQL, SAP ERP
-- **Responsibilities:**
-  - Data collection and analysis using SAP ERP and VPN.
-  - Performed ELT processes and prepared data for analysis.
-  - Designed data models for specific analytics purposes.
-  - Created source documentation to support analysis and reporting.
-- **Results & Skills Gained:**
-  - Enhanced SQL and Python data analysis skills.
-  - Gained experience in client-specific data management.
----
+**Development**  
+Java · JavaScript · Flutter · Git
 
-## 💬 Contact
+**Cloud**  
+Google Cloud · BigQuery
 
-- Email: puojeongin41@gmail.com
-- GitHub: [https://github.com/vy8w](https://github.com/vy8w)
+## 📬 Contact
 
----
-
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer)
+[Email](mailto:puojeongin41@gmail.com) · [GitHub](https://github.com/vy8w)
