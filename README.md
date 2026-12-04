@@ -1,4 +1,4 @@
-![Pyo Jeongin — Data, Insight, Ideas](./profile-banner.svg)
+![Pyo Jeongin — Data, Insight, Ideas](https://github.com/vy8w/vy8w/raw/69bf50ce5e63cfa2f3a022c946bacf618bc23ef7/profile-banner.svg)
 
 # Hi, I'm Pyo Jeongin.
 
